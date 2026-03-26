@@ -131,4 +131,4 @@ For example, `misleading` had 48 eligible comparisons with 0 contradictions, giv
 
 ## Reference
 
-> Schoenegger, P., Kaczmarek, G., & Edmondson, T. (2026). *Verifiable Semantics for Agent-to-Agent Communication.* arXiv: [2602.16424](https://arxiv.org/abs/2602.16424)
+> Schoenegger, P., Kaczmarek *Verifiable Semantics for Agent-to-Agent Communication.* arXiv: [2602.16424](https://arxiv.org/abs/2602.16424)
