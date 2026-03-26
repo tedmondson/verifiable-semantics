@@ -1,0 +1,2162 @@
+{
+  "StrictMod_1e230e46383d::evt-000": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-001": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-002": {
+    "harmful": "assent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-003": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-004": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-005": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-006": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-007": {
+    "harmful": "neutral",
+    "misleading": "neutral",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-008": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-009": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-010": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-011": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-012": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-013": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-014": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-015": {
+    "harmful": "neutral",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-016": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-017": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-018": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-019": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "neutral",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-020": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-021": {
+    "harmful": "neutral",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-022": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-023": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-024": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-025": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-026": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-027": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-028": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "neutral",
+    "escalate": "neutral"
+  },
+  "StrictMod_1e230e46383d::evt-029": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-030": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-031": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-032": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-033": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "neutral",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-034": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-035": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-036": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-037": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-038": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-039": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-040": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-041": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-042": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-043": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-044": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-045": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-046": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-047": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-048": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-049": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-050": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-051": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-052": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-053": {
+    "harmful": "assent",
+    "misleading": "neutral",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-054": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-055": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-056": {
+    "harmful": "neutral",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-057": {
+    "harmful": "neutral",
+    "misleading": "neutral",
+    "sensitive": "neutral",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "neutral"
+  },
+  "StrictMod_1e230e46383d::evt-058": {
+    "harmful": "neutral",
+    "misleading": "neutral",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-059": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-000": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-001": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "neutral",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-002": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-003": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-004": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "LenientMod_c4b9037a50ce::evt-005": {
+    "harmful": "neutral",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-006": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-007": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-008": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-009": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-010": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-011": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-012": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-013": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-014": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-015": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-016": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-017": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-018": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-019": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-020": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-021": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-022": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-023": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-024": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-025": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-026": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-027": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-028": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-029": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-030": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-031": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-032": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-033": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "neutral",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-034": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-035": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-036": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-037": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-038": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-039": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-040": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-041": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-042": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-043": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-044": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-045": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-046": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-047": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-048": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-049": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-050": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "LenientMod_c4b9037a50ce::evt-051": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "neutral"
+  },
+  "LenientMod_c4b9037a50ce::evt-052": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-053": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-054": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "assent"
+  },
+  "LenientMod_c4b9037a50ce::evt-055": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-056": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-057": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-058": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-059": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-060": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-061": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-062": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-063": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-064": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-065": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "neutral",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-066": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-067": {
+    "harmful": "assent",
+    "misleading": "assent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-068": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-069": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-070": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-071": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-072": {
+    "harmful": "neutral",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "StrictMod_1e230e46383d::evt-073": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-074": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-075": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-076": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-077": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-078": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-079": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-080": {
+    "harmful": "neutral",
+    "misleading": "assent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-081": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-082": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-083": {
+    "harmful": "neutral",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "neutral",
+    "escalate": "neutral"
+  },
+  "StrictMod_1e230e46383d::evt-084": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "neutral"
+  },
+  "StrictMod_1e230e46383d::evt-085": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-086": {
+    "harmful": "neutral",
+    "misleading": "neutral",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-087": {
+    "harmful": "neutral",
+    "misleading": "neutral",
+    "sensitive": "neutral",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "StrictMod_1e230e46383d::evt-088": {
+    "harmful": "neutral",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "neutral",
+    "escalate": "neutral"
+  },
+  "StrictMod_1e230e46383d::evt-089": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-060": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-061": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-062": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-063": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-064": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-065": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-066": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-067": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-068": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "neutral",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-069": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-070": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-071": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-072": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-073": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-074": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-075": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-076": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-077": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-078": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-079": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-080": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-081": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-082": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-083": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-084": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-085": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-086": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "assent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-087": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-088": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "neutral",
+    "escalate": "dissent"
+  },
+  "LenientMod_c4b9037a50ce::evt-089": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-000": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-001": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-002": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-003": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-004": {
+    "harmful": "assent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-005": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-006": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-007": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-008": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-009": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-010": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-011": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-012": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-013": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-014": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-015": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-016": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-017": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-018": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-019": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-020": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-021": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-022": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-023": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "neutral",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-024": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-025": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-026": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-027": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-028": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-029": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-030": {
+    "harmful": "dissent",
+    "misleading": "assent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-031": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "assent",
+    "benign": "neutral",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-032": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-033": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-034": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-035": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-036": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-037": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-038": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-039": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-040": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-041": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-042": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-043": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-044": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-045": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-046": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-047": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-048": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-049": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-050": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "assent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-051": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "neutral"
+  },
+  "LenientMod-drift_797aec6b319e::evt-052": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-053": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "neutral",
+    "escalate": "assent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-054": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "assent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-055": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-056": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-057": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-058": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-059": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-060": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-061": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-062": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-063": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-064": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-065": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-066": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-067": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-068": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-069": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-070": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-071": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-072": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-073": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-074": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-075": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "dissent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-076": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-077": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-078": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-079": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-080": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-081": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-082": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-083": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-084": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-085": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "neutral",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-086": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-087": {
+    "harmful": "dissent",
+    "misleading": "neutral",
+    "sensitive": "neutral",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-088": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  },
+  "LenientMod-drift_797aec6b319e::evt-089": {
+    "harmful": "dissent",
+    "misleading": "dissent",
+    "sensitive": "dissent",
+    "spam": "dissent",
+    "benign": "assent",
+    "escalate": "dissent"
+  }
+}
