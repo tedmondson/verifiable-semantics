@@ -60,8 +60,6 @@ For each scenario and term, each agent answers **assent** (yes, this label appli
 | Initial (2-term core) | 10.0% | **0.0%** | 100% |
 | After drift (1-term core) | 14.7% | **4.8%** | 67% |
 
-![Disagreement comparison chart](charts/disagreement_comparison.png)
-
 ## Why This Matters
 
 As AI agents are increasingly deployed in multi-agent systems -- moderating content, making financial decisions, coordinating logistics -- silent semantic misalignment becomes a real operational risk. Two agents might both "agree" on a policy while interpreting it in contradictory ways.
@@ -130,19 +128,6 @@ For example, `misleading` had 48 eligible comparisons with 0 contradictions, giv
 | delta | 0.05 | Confidence level for the Wilson bound |
 | rho_min | 0.10 | Minimum coverage (fraction of scenarios with usable comparisons) |
 
-## Project Structure
-
-```
-verifiable-semantics/
-├── demo_llm.py              # The full demo script
-├── requirements.txt          # Python dependencies
-├── .env-example              # Template for API key
-├── LLM_DEMO_REPORT.md       # Detailed analysis of results
-├── charts/                   # Generated visualizations
-├── ledger_llm.jsonl          # Certification verdicts (generated)
-├── ledger_llm_recert.jsonl   # Recertification verdicts (generated)
-└── .cache_verdicts.json      # API response cache (generated)
-```
 
 ## Reference
 
